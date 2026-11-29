@@ -97,12 +97,4 @@
 
 <br clear="both">
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pebble-software&theme=tokyo-night&custom_title=My%20Contributions&radius=90&area=true&hide_border=true&hide_title=false" height="250" alt="activity-graph graph"  />
-</div>
-
-###
-
-<br clear="both">
-
 ###
