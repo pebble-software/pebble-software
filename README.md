@@ -73,9 +73,10 @@ I'm a self-taught full-stack engineer who loves building software for industries
 
 ## 🧰 Toolbox
 
-<p align="center">
-  <img src="assets/toolbox.svg" alt="TypeScript, JavaScript, Python, HTML, CSS, React, Next.js, Vite, Tailwind, TanStack, Base UI, Node.js, Cloudflare Workers, Hono, MongoDB, Cloudflare D1, Drizzle, Zod, pnpm, Vitest, Storybook, GitHub Actions, Docker, Figma" width="100%" />
-</p>
+- 🗣️ **Languages:** TypeScript · JavaScript · Python · HTML · CSS
+- 🎨 **Frontend:** React · Next.js · Vite · Tailwind · TanStack · Base UI
+- ⚡ **Backend & edge:** Node.js · Cloudflare Workers · Hono · MongoDB · D1 · Drizzle · Zod
+- 🔧 **Tooling & design:** pnpm · Vitest · Storybook · GitHub Actions · Docker · Figma
 
 <br />
 
