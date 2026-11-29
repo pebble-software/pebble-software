@@ -1,89 +1,108 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Hi, I'm Daniel. Co-founder of Pebble Software, full-stack engineer building software for early education providers." width="100%" />
-</p>
+<h2 align="left">Hi 👋! My name is Daniel and I'm a co-founder of Pebble Software Inc</h2>
 
-<p align="center">
-  🌐 <a href="https://pebble.software"><b>pebble.software</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  📍 <b>Cape Town, South Africa</b>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  🛠️ <b>Full-stack, front to edge</b>
-</p>
+###
 
-<br />
+<h5 align="left">I’m a self-taught full-stack developer passionate about building enterprise web applications tailored to niche industries. My focus is on crafting scalable, efficient, and user-friendly solutions that help businesses streamline operations and drive success.</h5>
 
-## 👋 About me
+###
 
-I'm a self-taught full-stack engineer who loves building software for industries the big platforms overlook. I work across the whole product, from data models and edge infrastructure to the last hover state. I like boring, reliable systems with bold, joyful interfaces on top.
+<h6 align="left">🔭 I am currently working on an enterprise web app for Early Education Providers</h6>
 
-- 🏢 Co-founder of **[Pebble Software](https://pebble.software)**, where I lead our platform for early education providers
-- 🎨 I built **Pebble UI**, the neo-brutalist component library behind our apps
-- ⚡ Currently deep in **Cloudflare Workers**, Durable Objects and React Server Components
-- 🧪 I believe tests come with the feature, not after it
-- 🌱 Self-taught, still learning something new every week
+###
 
-<br />
+<h6 align="left">💡 Exploring: Scalable architectures for high-traffic web apps</h6>
 
-<p align="center">
-  <img src="assets/stats.svg" alt="870+ commits across Pebble repos. 40+ components in Pebble UI. 90+ test suites in Pebble ECS. One Cloudflare Worker per customer." width="100%" />
-</p>
+###
 
-<br />
+<h6 align="left">🚀 Improving: Authentication flows and cloud infrastructure</h6>
 
-## ⚡ What I focus on
+###
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <h3>🌍</h3>
-      <b>Edge-native full stack</b><br />
-      <sub>Server-rendered React on Cloudflare Workers, with state in Durable Objects, KV and D1, close to every user.</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h3>🏫</h3>
-      <b>Modelling messy domains</b><br />
-      <sub>Turning real-world workflows like forms, assessments, reports and signatures into clean data models.</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h3>🧩</h3>
-      <b>Design systems</b><br />
-      <sub>Accessible primitives, a strong visual identity, and components teams can install and own.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <h3>🚀</h3>
-      <b>Multi-tenant delivery</b><br />
-      <sub>Isolated per-customer deployments, rolled out automatically and safely from a single branch.</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h3>🧪</h3>
-      <b>Tests that earn trust</b><br />
-      <sub>Vitest unit and integration suites, in-memory databases, MSW and Playwright smoke tests.</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h3>✨</h3>
-      <b>Intentional UX</b><br />
-      <sub>Haptics, keyboard-first command menus, fast feedback. Small details that make software feel calm.</sub>
-    </td>
-  </tr>
-</table>
+<h6 align="left">📊 Optimizing: Database performance for large-scale data handling</h6>
 
-<br />
+###
 
-## 🧰 Toolbox
+<h6 align="left">🛠️ Building: Plug-and-play solutions for SaaS applications</h6>
 
-- 🗣️ **Languages:** TypeScript · JavaScript · Python · HTML · CSS
-- 🎨 **Frontend:** React · Next.js · Vite · Tailwind · TanStack · Base UI
-- ⚡ **Backend & edge:** Node.js · Cloudflare Workers · Hono · MongoDB · D1 · Drizzle · Zod
-- 🔧 **Tooling & design:** pnpm · Vitest · Storybook · GitHub Actions · Docker · Figma
+###
 
-<br />
+<h6 align="left">🎯 Focusing: On a user-driven approach to ensure intuitive and intentional experiences</h6>
 
-<p align="center">
-  <img src="assets/divider.svg" alt="" width="100%" />
-</p>
+###
 
-<p align="center">
-  <b>Building something for an underserved industry? I'd love to hear about it.</b> 👋
-</p>
+<br clear="both">
+
+<p align="left">🗣️ Languages</p>
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="30" alt="typescript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" height="30" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" height="30" alt="css3 logo"  />
+</div>
+
+###
+
+<br clear="both">
+
+<p align="left">🏗️ Frameworks, infrastructure and databases</p>
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=express" height="30" alt="express logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-plain-wordmark.svg" height="30" alt="mongodb logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="30" alt="docker logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="30" alt="googlecloud logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="30" alt="amazonwebservices logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=vercel" height="30" alt="vercel logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="30" alt="azure logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" alt="npm logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/yarn/2C8EBB" height="30" alt="yarn logo"  />
+</div>
+
+###
+
+<p align="left">🌀 Other</p>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=github" height="30" alt="github logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="30" alt="vscode logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=ai" height="30" alt="adobeillustrator logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=ps" height="30" alt="adobephotoshop logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=figma" height="30" alt="figma logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=svg" height="30" alt="svg logo"  />
+</div>
+
+###
+
+<br clear="both">
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pebble-software&theme=tokyo-night&custom_title=My%20Contributions&radius=90&area=true&hide_border=true&hide_title=false" height="250" alt="activity-graph graph"  />
+</div>
+
+###
+
+<br clear="both">
+
+###
